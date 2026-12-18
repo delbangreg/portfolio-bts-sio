@@ -1,0 +1,18 @@
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Paramètres locaux des éditeurs
+.vscode/
+
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
+
+# Fichiers système macOS
+.DS_Store
+
+# Fichiers secrets et configuration locale
+.env
+.env.*
+!.env.example
