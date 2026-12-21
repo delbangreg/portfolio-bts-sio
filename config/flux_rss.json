@@ -1,0 +1,34 @@
+{
+    "sources": [
+        {
+            "nom": "CERT-FR",
+            "categorie": "Cybersécurité",
+            "url": "http://www.cert.ssi.gouv.fr/site/cert-fr.rss"
+        },
+        {
+            "nom": "The Hacker News",
+            "categorie": "Cybersécurité",
+            "url": "http://thehackernews.com/feeds/posts/default"
+        },
+        {
+            "nom": "BleepingComputer",
+            "categorie": "Cybersécurité",
+            "url": "http://www.bleepingcomputer.com/forum25.xml"
+        },
+        {
+            "nom": "LeMagIT",
+            "categorie": "Réseaux et systèmes",
+            "url": "http://www.lemagit.fr/feed/all.xml"
+        },
+        {
+            "nom": "Cisco Blogs",
+            "categorie": "Réseaux et systèmes",
+            "url": "http://blogs.cisco.com/feed/"
+        },
+        {
+            "nom": "Microsoft Security Blog",
+            "categorie": "Cybersécurité",
+            "url": "https://www.microsoft.com/en-us/security/blog/feed/"
+        }
+    ]
+}

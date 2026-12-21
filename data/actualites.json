@@ -1,0 +1,405 @@
+{
+    "derniere_mise_a_jour": "2026-12-21T21:14:18.908418+00:00",
+    "actualites": [
+        {
+            "titre": "Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift",
+            "sous_titre": "Two pressures on SASE trust: faster vulnerability detection and exploitation via frontier AI models and post-quantum cryptography.",
+            "categorie": "Réseaux et systèmes",
+            "source": "Cisco Blogs",
+            "date": "2026-12-21T19:30:43+00:00",
+            "url": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift"
+        },
+        {
+            "titre": "Beyond Detection: Prove the Recovery",
+            "sous_titre": "Most SASE platforms can show that performance is degrading. The harder questions are why, what should change, and whether the business workflow recovered.",
+            "categorie": "Réseaux et systèmes",
+            "source": "Cisco Blogs",
+            "date": "2026-12-21T19:30:31+00:00",
+            "url": "https://blogs.cisco.com/security/beyond-detection-prove-the-recovery"
+        },
+        {
+            "titre": "AI Agents Don’t Clock Out: Rethinking Credentials for Every Action",
+            "sous_titre": "Giving AI agents reusable credentials is risky. Why standing credentials fall short, what action-level authorization fixes, how Cisco SASE addresses this.",
+            "categorie": "Réseaux et systèmes",
+            "source": "Cisco Blogs",
+            "date": "2026-12-21T19:30:12+00:00",
+            "url": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action"
+        },
+        {
+            "titre": "As Human Clicks Expand to Agent Swarms, How Must SASE Transform?",
+            "sous_titre": "A single instruction to an AI agent can become dozens of parallel requests. What does this shift means for Secure Access Service Edge (SASE)?",
+            "categorie": "Réseaux et systèmes",
+            "source": "Cisco Blogs",
+            "date": "2026-12-21T19:30:10+00:00",
+            "url": "https://blogs.cisco.com/security/as-human-clicks-expand-to-agent-swarms-how-must-sase-transform"
+        },
+        {
+            "titre": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+            "sous_titre": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the ...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T18:53:31+00:00",
+            "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+        },
+        {
+            "titre": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+            "sous_titre": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for t...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T18:33:29+00:00",
+            "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+        },
+        {
+            "titre": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+            "sous_titre": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T18:09:44+00:00",
+            "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+        },
+        {
+            "titre": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+            "sous_titre": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersk...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T17:56:57+00:00",
+            "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+        },
+        {
+            "titre": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+            "sous_titre": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders ...",
+            "categorie": "Cybersécurité",
+            "source": "Microsoft Security Blog",
+            "date": "2026-12-21T16:48:41+00:00",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
+        },
+        {
+            "titre": "E-Rate Funding Year 2027 FCC Form 471 Filing Window Opens",
+            "sous_titre": "The E-Rate FY2027 application window opens January 13, 2027. Review critical filing deadlines and explore the FCC's finalized Eligible Services List, including important reclassifications for software-based services.",
+            "categorie": "Réseaux et systèmes",
+            "source": "Cisco Blogs",
+            "date": "2026-12-21T16:00:46+00:00",
+            "url": "https://blogs.cisco.com/industries/e-rate-funding-year-2027-fcc-form-471-filing-window-opens"
+        },
+        {
+            "titre": "12 Days of Learning 2026: Your Daily Guide from First Steps to What’s Next",
+            "sous_titre": "Explore 12 days of lessons and hands-on tutorials in AI, security, Linux, and automation—and enter to win a Cisco certification exam voucher.",
+            "categorie": "Réseaux et systèmes",
+            "source": "Cisco Blogs",
+            "date": "2026-12-21T16:00:33+00:00",
+            "url": "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-1"
+        },
+        {
+            "titre": "Objects at Rest Stay at Rest: 5 Security Predictions for 2027",
+            "sous_titre": "Most 2027 security predictions will be about force: frontier AI finding bugs at machine speed, agents everywhere, quantum around the corner. This is different.",
+            "categorie": "Réseaux et systèmes",
+            "source": "Cisco Blogs",
+            "date": "2026-12-21T16:00:33+00:00",
+            "url": "https://blogs.cisco.com/security/objects-at-rest-stay-at-rest-5-security-predictions-for-2027"
+        },
+        {
+            "titre": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+            "sous_titre": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job inter...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T15:10:41+00:00",
+            "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+        },
+        {
+            "titre": "Reimagining retail for the agentic era: Meet Cisco at NRF 2027",
+            "sous_titre": "Retailers want to put AI to work in their stores without adding cost, complexity or risk. At NRF 2027, January 10-12 in New York, visit Cisco at Booth 6131 to see how the network can help you sell more, spend less and protect what you've...",
+            "categorie": "Réseaux et systèmes",
+            "source": "Cisco Blogs",
+            "date": "2026-12-21T14:21:53+00:00",
+            "url": "https://blogs.cisco.com/industries/reimagining-retail-for-the-agentic-era-meet-cisco-at-nrf-2027"
+        },
+        {
+            "titre": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+            "sous_titre": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machi...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T12:29:54+00:00",
+            "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+        },
+        {
+            "titre": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+            "sous_titre": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the A...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T12:21:36+00:00",
+            "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+        },
+        {
+            "titre": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+            "sous_titre": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android d...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T11:30:25+00:00",
+            "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+        },
+        {
+            "titre": "Your Post-Quantum Migration Needs Five Deadlines",
+            "sous_titre": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical qu...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T11:30:00+00:00",
+            "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+        },
+        {
+            "titre": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+            "sous_titre": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations ...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-21T07:27:23+00:00",
+            "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+        },
+        {
+            "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+            "sous_titre": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the fl...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-19T07:23:54+00:00",
+            "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+        },
+        {
+            "titre": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+            "sous_titre": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experie...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-19T06:57:04+00:00",
+            "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+        },
+        {
+            "titre": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+            "sous_titre": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabi...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-19T06:49:06+00:00",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        },
+        {
+            "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+            "sous_titre": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a mali...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T17:45:31+00:00",
+            "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+        },
+        {
+            "titre": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "sous_titre": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate thei...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T17:44:35+00:00",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        },
+        {
+            "titre": "Your Eyes Can Deceive You: Scaling Multi-MCP Assurance with ThousandEyes and Cisco IQ",
+            "sous_titre": "See how MSPs are mastering AgenticOps. By integrating ThousandEyes and Cisco IQ via MCP, your team can build a self-healing NOC and accelerate root cause identification, proving that success relies on smart integration rather than massiv...",
+            "categorie": "Réseaux et systèmes",
+            "source": "Cisco Blogs",
+            "date": "2026-12-18T17:30:23+00:00",
+            "url": "https://blogs.cisco.com/partner/your-eyes-can-deceive-you-scaling-multi-mcp-assurance-with-thousandeyes-and-cisco-iq"
+        },
+        {
+            "titre": "Accelerating the transition to stronger cryptography",
+            "sous_titre": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+            "categorie": "Cybersécurité",
+            "source": "Microsoft Security Blog",
+            "date": "2026-12-18T17:00:00+00:00",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+        },
+        {
+            "titre": "MDASH helps teams strengthen cryptography in source code",
+            "sous_titre": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source c...",
+            "categorie": "Cybersécurité",
+            "source": "Microsoft Security Blog",
+            "date": "2026-12-18T17:00:00+00:00",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+        },
+        {
+            "titre": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+            "sous_titre": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in f...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T12:02:23+00:00",
+            "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+        },
+        {
+            "titre": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+            "sous_titre": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-t...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T11:37:38+00:00",
+            "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+        },
+        {
+            "titre": "How to Prove Your AI Guardrails Stop Real Attacks",
+            "sous_titre": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed ...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T11:25:19+00:00",
+            "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+        },
+        {
+            "titre": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+            "sous_titre": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests ...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T11:13:35+00:00",
+            "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+        },
+        {
+            "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+            "sous_titre": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog,...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T08:56:08+00:00",
+            "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        },
+        {
+            "titre": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+            "sous_titre": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports publish...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T06:04:58+00:00",
+            "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+        },
+        {
+            "titre": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+            "sous_titre": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning ...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T06:00:54+00:00",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+        },
+        {
+            "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+            "sous_titre": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), ...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T05:21:43+00:00",
+            "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        },
+        {
+            "titre": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+            "sous_titre": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T05:21:26+00:00",
+            "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        },
+        {
+            "titre": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+            "sous_titre": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary co...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-18T05:18:19+00:00",
+            "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+        },
+        {
+            "titre": "How Project Hyenas found a missing reference in ksmbd",
+            "sous_titre": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+            "categorie": "Cybersécurité",
+            "source": "Microsoft Security Blog",
+            "date": "2026-12-17T21:07:16+00:00",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+        },
+        {
+            "titre": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+            "sous_titre": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, w...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T19:48:21+00:00",
+            "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+        },
+        {
+            "titre": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+            "sous_titre": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T18:55:47+00:00",
+            "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+        },
+        {
+            "titre": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+            "sous_titre": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories publi...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T14:55:00+00:00",
+            "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+        },
+        {
+            "titre": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+            "sous_titre": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents witho...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T14:49:19+00:00",
+            "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+        },
+        {
+            "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+            "sous_titre": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T14:24:20+00:00",
+            "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+        },
+        {
+            "titre": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+            "sous_titre": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab rec...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T13:51:19+00:00",
+            "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+        },
+        {
+            "titre": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+            "sous_titre": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQ...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T12:57:41+00:00",
+            "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+        },
+        {
+            "titre": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+            "sous_titre": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and pr...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T12:40:00+00:00",
+            "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+        },
+        {
+            "titre": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+            "sous_titre": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the larges...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T11:30:39+00:00",
+            "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+        },
+        {
+            "titre": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+            "sous_titre": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m....",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T08:47:35+00:00",
+            "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+        },
+        {
+            "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+            "sous_titre": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organizatio...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T08:36:28+00:00",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+        },
+        {
+            "titre": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+            "sous_titre": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as cons...",
+            "categorie": "Cybersécurité",
+            "source": "The Hacker News",
+            "date": "2026-12-17T08:30:11+00:00",
+            "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+        }
+    ]
+}
