@@ -11,7 +11,7 @@
 <body>
     <header>
         <nav class="navbar container" aria-label="Navigation principale">
-            <a href="index.html" class="logo">PORTFOLIO.SISR</a>
+            <a href="index.html" class="logo">C:\ PORTFOLIO \ BTS SIO \ GREGORY TANGUY</a>
             <ul class="nav-links">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="profil.html">Profil</a></li>
@@ -37,11 +37,11 @@
         </section>
 
         <div class="page-content container">
-            <p class="notice">
-                Les cartes ci-dessous sont des exemples fictifs pour te montrer la
-                présentation. Remplace leur contenu par tes réalisations réelles
-                avant de publier le portfolio.
-            </p>
+            <nav class="card-grid realisation-shortcuts" aria-label="Accès direct aux réalisations">
+                <a class="content-card" href="#ecole"><h3>Réalisation à l’école →</h3></a>
+                <a class="content-card" href="#entreprise"><h3>Réalisation en entreprise →</h3></a>
+                <a class="content-card" href="#personnel"><h3>Projet personnel →</h3></a>
+            </nav>
 
             <section class="content-section" id="ecole">
                 <h2 class="section-title">Réalisations à l’<span>école</span></h2>
@@ -197,14 +197,14 @@
             <section class="content-section" id="personnel">
                 <h2 class="section-title">Projets <span>personnels</span></h2>
                 <div class="realisation-grid">
-                    <!-- AJOUTER UNE CARTE : copie-colle un bloc details.realisation-card et remplace l’exemple par ton projet personnel. -->
+                    <!-- AJOUTER UNE CARTE : copie-colle le bloc details ci-dessous, puis remplace l’emoji, le titre, le résumé, les étapes et la documentation. -->
                     <details class="realisation-card" data-tilt>
                         <summary class="realisation-card-summary">
-                            <span class="realisation-emoji" aria-hidden="true">🏠</span>
+                            <span class="realisation-emoji" aria-hidden="true">📰</span>
                             <span class="realisation-heading">
-                                <span class="realisation-label">EXEMPLE FICTIF · À REMPLACER</span>
-                                <strong class="realisation-title">Laboratoire informatique à la maison</strong>
-                                <span class="realisation-teaser">Monter un environnement de test isolé pour apprendre l’administration système.</span>
+                                <span class="realisation-label">PROJET PERSONNEL</span>
+                                <strong class="realisation-title">Veille technologique automatisée</strong>
+                                <span class="realisation-teaser">Automatisation du suivi technique et sécuritaire via agrégateur RSS.</span>
                             </span>
                             <span class="realisation-toggle" aria-hidden="true">+</span>
                         </summary>
@@ -212,57 +212,36 @@
                             <section>
                                 <h3>Résumé de la réalisation</h3>
                                 <p>
-                                    Exemple fictif d’un laboratoire personnel composé de machines
-                                    virtuelles. Il permettrait de tester des configurations dans un
-                                    environnement isolé avant de les documenter.
+                                    Mise en place d'un système de veille technologique automatisée
+                                    utilisant Python et les flux RSS pour récupérer, filtrer et
+                                    centraliser des actualités en cybersécurité et réseaux. L'exécution
+                                    du script est programmée avec GitHub Actions afin de mettre à jour
+                                    automatiquement les actualités affichées sur mon portfolio via
+                                    GitHub Pages.
                                 </p>
                             </section>
                             <section>
                                 <h3>Objectif et démarche</h3>
                                 <ul>
-                                    <li>Définir les objectifs d’apprentissage et les limites du laboratoire.</li>
-                                    <li>Créer un environnement de test local sans données sensibles.</li>
-                                    <li>Noter les essais, les erreurs rencontrées et les solutions retenues.</li>
+                                    <li>Mettre en place une veille automatisée sur la cybersécurité, les réseaux et les systèmes.</li>
+                                    <li>Centraliser des sources d'information grâce aux flux RSS.</li>
+                                    <li>Récupérer et filtrer les actualités avec Python.</li>
+                                    <li>Afficher les articles sur la page « Veille » du portfolio.</li>
+                                    <li>Automatiser les mises à jour hebdomadaires avec GitHub Actions.</li>
                                 </ul>
                             </section>
                             <section class="realisation-documentation">
                                 <h3>Documentation supplémentaire</h3>
-                                <p>À ajouter : schéma simplifié, liste des outils et journal d’apprentissage.</p>
-                            </section>
-                        </div>
-                    </details>
-
-                    <!-- Pour ajouter un autre projet personnel, copie-colle le bloc details ci-dessus et modifie son emoji et ses sections. -->
-                    <details class="realisation-card" data-tilt>
-                        <summary class="realisation-card-summary">
-                            <span class="realisation-emoji" aria-hidden="true">⚙️</span>
-                            <span class="realisation-heading">
-                                <span class="realisation-label">EXEMPLE FICTIF · À REMPLACER</span>
-                                <strong class="realisation-title">Script de suivi d’inventaire</strong>
-                                <span class="realisation-teaser">Automatiser la mise en forme d’une liste de matériel de test.</span>
-                            </span>
-                            <span class="realisation-toggle" aria-hidden="true">+</span>
-                        </summary>
-                        <div class="realisation-details">
-                            <section>
-                                <h3>Résumé de la réalisation</h3>
                                 <p>
-                                    Cet exemple fictif décrit un petit script local qui lit un fichier
-                                    d’inventaire de test et produit une sortie plus facile à consulter.
-                                    Il n’utilise aucune donnée provenant d’une entreprise.
+                                    <a class="text-link" href="https://github.com/delbangreg/portfolio-bts-sio/tree/main" target="_blank" rel="noopener noreferrer">
+                                        ↗ Consulter le dépôt GitHub
+                                    </a>
                                 </p>
-                            </section>
-                            <section>
-                                <h3>Objectif et démarche</h3>
-                                <ul>
-                                    <li>Définir un format de données d’exemple et les informations à afficher.</li>
-                                    <li>Écrire le script et tester plusieurs cas, dont des entrées incorrectes.</li>
-                                    <li>Documenter son utilisation et ses limites.</li>
-                                </ul>
-                            </section>
-                            <section class="realisation-documentation">
-                                <h3>Documentation supplémentaire</h3>
-                                <p>À ajouter : code source, instructions d’utilisation et exemples de fichiers fictifs.</p>
+                                <p>
+                                    <a class="text-link" href="assets/documents/documentation_veille_technologique.pdf" target="_blank" rel="noopener noreferrer">
+                                        📄 Consulter la documentation du projet (PDF)
+                                    </a>
+                                </p>
                             </section>
                         </div>
                     </details>

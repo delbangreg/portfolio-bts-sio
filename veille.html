@@ -6,11 +6,12 @@
     <meta name="description" content="Ma veille technologique sur la cybersécurité et les systèmes d'information.">
     <title>Veille technologique | Portfolio BTS SIO SISR</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
     <header>
         <nav class="navbar container" aria-label="Navigation principale">
-            <a href="index.html" class="logo">PORTFOLIO.SISR</a>
+            <a href="index.html" class="logo">C:\ PORTFOLIO \ BTS SIO \ GREGORY TANGUY</a>
             <ul class="nav-links">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="profil.html">Profil</a></li>
@@ -46,12 +47,10 @@
             <section class="content-section">
                 <h2 class="section-title">Ma méthode de <span>veille</span></h2>
                 <article class="content-card">
-                    <ol class="steps-list">
-                        <li>Consulter régulièrement des sources spécialisées et institutionnelles.</li>
-                        <li>Vérifier la date, la source et le contexte de chaque information.</li>
-                        <li>Résumer les informations utiles avec ses propres mots et noter la source.</li>
-                        <li>Relier les enseignements aux pratiques d’administration et de sécurisation des systèmes.</li>
-                    </ol>
+                    
+                        <li>Agrégation automatique de mes flux RSS (Feedly) spécialisés en Réseaux et Cybersécurité.</li>
+                        
+                    
                 </article>
             </section>
             <section class="content-section">
@@ -69,12 +68,22 @@
                     </article>
                 </div>
             </section>
-            <section class="content-section">
-                <h2 class="section-title">Journal de <span>veille</span></h2>
-                <article class="content-card">
-                    <p>Ajoute ici tes articles réellement lus : date, titre, source, résumé personnel et lien vers la publication d’origine.</p>
-                    <p class="placeholder-note">Aucun article n’est ajouté pour le moment.</p>
-                </article>
+            <section class="content-section" id="journal-veille" aria-labelledby="news-title">
+                <h2 class="section-title" id="news-title">Actualités de ma <span>veille</span></h2>
+                <div class="news-toolbar">
+                    <label for="news-category">Filtrer par catégorie</label>
+                    <select id="news-category" name="category">
+                        <option value="all">Toutes les catégories</option>
+                    </select>
+                </div>
+                <p class="news-updated">
+                    Dernière mise à jour :
+                    <time id="news-last-updated">Chargement…</time>
+                </p>
+                <p class="news-status" id="news-status" role="status" aria-live="polite">
+                    Chargement des actualités…
+                </p>
+                <div class="news-grid" id="news-list" aria-live="polite"></div>
             </section>
         </section>
     </main>
