@@ -6,7 +6,9 @@ const prefersReducedMotion = window.matchMedia(
 ).matches;
 
 if (supportsPointerTilt && !prefersReducedMotion) {
-    document.querySelectorAll(".realisation-card[data-tilt]").forEach((card) => {
+    document.querySelectorAll(
+        ".realisation-card[data-tilt], .cv-flip-card[data-tilt]"
+    ).forEach((card) => {
         card.addEventListener("pointermove", (event) => {
             if (event.pointerType !== "mouse") {
                 return;
@@ -32,6 +34,29 @@ if (supportsPointerTilt && !prefersReducedMotion) {
         });
     });
 }
+
+document.querySelectorAll(".cv-flip-card").forEach((card) => {
+    const front = card.querySelector(".cv-flip-front");
+    const back = card.querySelector(".cv-flip-back");
+    const returnButton = card.querySelector(".cv-flip-return");
+
+    function setFlipped(flipped) {
+        card.classList.toggle("is-flipped", flipped);
+        front.setAttribute("aria-expanded", String(flipped));
+        back.setAttribute("aria-hidden", String(!flipped));
+        back.inert = !flipped;
+    }
+
+    front.addEventListener("click", () => {
+        setFlipped(true);
+        returnButton.focus();
+    });
+
+    returnButton.addEventListener("click", () => {
+        setFlipped(false);
+        front.focus();
+    });
+});
 
 const realisationGrids = document.querySelectorAll(".realisation-grid");
 

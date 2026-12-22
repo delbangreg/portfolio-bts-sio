@@ -10,7 +10,7 @@
 <body>
     <header>
         <nav class="navbar container" aria-label="Navigation principale">
-            <a href="index.html" class="logo">C:\ PORTFOLIO \ BTS SIO \ GREGORY TANGUY</a>
+            <a href="index.html" class="logo"><img src="assets/images/esna-logo.webp" alt="Logo de l’ESNA Bretagne">C:\ PORTFOLIO \ BTS SIO \ GREGORY TANGUY</a>
             <ul class="nav-links">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="profil.html">Profil</a></li>
@@ -30,19 +30,36 @@
                 <p class="page-description">Une question sur mon parcours ou mes réalisations ?</p>
             </div>
         </section>
-        <section class="page-content container">
-            <article class="content-card contact-card">
+        <section class="page-content container contact-layout">
+            <article class="content-card contact-card" id="coordonnees">
                 <h2>Mes coordonnées</h2>
                 <p>
                     Vous pouvez me contacter par e-mail, téléphone ou via mon profil GitHub.
                 </p>
-                <p class="placeholder-note">Adresse e-mail : gregorytanguy99@gmail.com</p>
-                <p class="placeholder-note">Téléphone : 07 88 22 84 85.</p>
-                <p class="placeholder-note">
-                    GitHub :
-                    <a href="https://github.com/delbangreg" target="_blank" rel="noopener noreferrer">github.com/delbangreg</a>
-                </p>
+                <div class="contact-items">
+                    <p class="contact-item">
+                        <span class="contact-item-emoji" aria-hidden="true">📧</span>
+                        <span><strong>Adresse e-mail</strong><br>gregorytanguy99@gmail.com</span>
+                    </p>
+                    <p class="contact-item">
+                        <span class="contact-item-emoji" aria-hidden="true">📱</span>
+                        <span><strong>Téléphone</strong><br>07 88 22 84 85</span>
+                    </p>
+                    <p class="contact-item">
+                        <span class="contact-item-emoji" aria-hidden="true">💻</span>
+                        <span><strong>GitHub</strong><br><a href="https://github.com/delbangreg" target="_blank" rel="noopener noreferrer">github.com/delbangreg</a></span>
+                    </p>
+                </div>
             </article>
+            <a class="content-card cv-download-card" href="assets/documents/CV_Gregorytanguy%20%283%29.pdf" download="CV_Gregorytanguy (3).pdf">
+                <svg class="cv-download-icon" viewBox="0 0 96 96" aria-hidden="true" focusable="false">
+                    <path d="M24 7h32l18 18v64H24z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+                    <path d="M56 8v19h18M35 44h28M35 53h28" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="48" y="78" fill="currentColor" font-size="16" font-weight="700" text-anchor="middle">PDF</text>
+                </svg>
+                <strong>Télécharger mon CV</strong>
+                <span>Format PDF</span>
+            </a>
         </section>
     </main>
     <footer><div class="container"><p>© 2026-2027 · Portfolio BTS SIO SISR · Grégory TANGUY</p></div></footer>

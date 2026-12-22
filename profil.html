@@ -7,11 +7,12 @@
     <meta name="description" content="Mon profil, ma formation en BTS SIO SISR, mon expérience en alternance et mon CV.">
     <title>Profil | Portfolio BTS SIO SISR</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
     <header>
         <nav class="navbar container" aria-label="Navigation principale">
-            <a href="index.html" class="logo">C:\ PORTFOLIO \ BTS SIO \ GREGORY TANGUY</a>
+            <a href="index.html" class="logo"><img src="assets/images/esna-logo.webp" alt="Logo de l’ESNA Bretagne">C:\ PORTFOLIO \ BTS SIO \ GREGORY TANGUY</a>
             <ul class="nav-links">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="profil.html" class="active" aria-current="page">Profil</a></li>
@@ -43,7 +44,14 @@
                         porte sur l’installation, l’administration et la sécurisation
                         des infrastructures informatiques.
                     </p>
-                    <p class="placeholder-note">Établissement et dates de formation à compléter.</p>
+
+                    <p class="placeholder-note"></p>
+                    <img class="formation-logo" src="assets/images/esna-logo.webp" alt="Logo de l’ESNA Bretagne">
+                    
+                    
+                    <p class="placeholder-note">Adresse : 6 Rue Maryse Bastié, 35170 Bruz </p>
+                    <p class="placeholder-note">Numéro de téléphone : 02 99 52 54 54 </p>
+                    <p class="placeholder-note">lien : <a href="https://esna.bzh" target="_blank" rel="noopener noreferrer">https://esna.bzh</a></p>
                 </article>
             </section>
 
@@ -63,13 +71,84 @@
 
             <section class="content-section" id="cv">
                 <h2 class="section-title">Mon <span>CV</span></h2>
+                <a class="text-link cv-contact-link" href="contact.html#coordonnees">Télécharger mon CV →</a>
                 <article class="content-card">
-                    <h3>Curriculum vitæ</h3>
-                    <p>
-                        Le fichier du CV n’a pas encore été ajouté. Après l’avoir
-                        déposé dans <code>assets/documents/</code>, remplace ce texte
-                        par un lien vers son nom de fichier.
-                    </p>
+                    <h3>Grégory Tanguy</h3>
+                    <p class="card-meta">BTS SIO · option SISR · ESNA UIMM · 2026–2028 · rythme d’alternance : 2 semaines / 2 semaines</p>
+
+                    <div class="cv-summary-grid">
+                        <article class="cv-flip-card" data-tilt>
+                            <div class="cv-flip-inner">
+                                <button class="cv-flip-face cv-flip-front" type="button" aria-expanded="false" aria-controls="cv-back-formation">
+                                    <span class="cv-flip-icon" aria-hidden="true">🎓</span>
+                                    <span class="cv-flip-label">Formation</span>
+                                    <span class="cv-flip-hint">Cliquer pour retourner</span>
+                                </button>
+                                <div class="cv-flip-face cv-flip-back" id="cv-back-formation" aria-hidden="true" inert>
+                                    <h4>Formation</h4>
+                                    <ul>
+                                        <li>BTS SIO, option SISR — ESNA UIMM (2026–2028).</li>
+                                        <li>MOOC SecNumAcadémie de l’ANSSI — novembre 2025, environ 18 heures.</li>
+                                        <li>Bac STI2D, spécialité SIN — Lycée Marcel Callo, 2023–2026, mention assez bien.</li>
+                                    </ul>
+                                    <button class="cv-flip-return" type="button">Retourner la carte</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="cv-flip-card" data-tilt>
+                            <div class="cv-flip-inner">
+                                <button class="cv-flip-face cv-flip-front" type="button" aria-expanded="false" aria-controls="cv-back-competences">
+                                    <span class="cv-flip-icon" aria-hidden="true">🛠️</span>
+                                    <span class="cv-flip-label">Compétences</span>
+                                    <span class="cv-flip-hint">Cliquer pour retourner</span>
+                                </button>
+                                <div class="cv-flip-face cv-flip-back" id="cv-back-competences" aria-hidden="true" inert>
+                                    <h4>Compétences</h4>
+                                    <ul>
+                                        <li>Support informatique : préparation de matériel, gestion de tickets et masterisation de postes.</li>
+                                        <li>HTML et CSS (bases), JavaScript et SolidWorks.</li>
+                                        <li>Projet Robot Festa : programmation, soudure et découpe laser.</li>
+                                    </ul>
+                                    <button class="cv-flip-return" type="button">Retourner la carte</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="cv-flip-card" data-tilt>
+                            <div class="cv-flip-inner">
+                                <button class="cv-flip-face cv-flip-front" type="button" aria-expanded="false" aria-controls="cv-back-experiences">
+                                    <span class="cv-flip-icon" aria-hidden="true">💼</span>
+                                    <span class="cv-flip-label">Expériences</span>
+                                    <span class="cv-flip-hint">Cliquer pour retourner</span>
+                                </button>
+                                <div class="cv-flip-face cv-flip-back" id="cv-back-experiences" aria-hidden="true" inert>
+                                    <h4>Expériences</h4>
+                                    <ul>
+                                        <li>Expérience chez Experis (ESN), juin 2024 : missions de support informatique pendant 10 jours.</li>
+                                        <li>CDD chez Mix Buffet, site de Guer, été 2026 : préparateur pesée.</li>
+                                    </ul>
+                                    <button class="cv-flip-return" type="button">Retourner la carte</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="cv-flip-card" data-tilt>
+                            <div class="cv-flip-inner">
+                                <button class="cv-flip-face cv-flip-front" type="button" aria-expanded="false" aria-controls="cv-back-atouts">
+                                    <span class="cv-flip-icon" aria-hidden="true">🌍</span>
+                                    <span class="cv-flip-label">Langues et points forts</span>
+                                    <span class="cv-flip-hint">Cliquer pour retourner</span>
+                                </button>
+                                <div class="cv-flip-face cv-flip-back" id="cv-back-atouts" aria-hidden="true" inert>
+                                    <h4>Langues et points forts</h4>
+                                    <ul>
+                                        <li>Français : langue maternelle · Anglais : B2 · Allemand : A1.</li>
+                                        <li>Travail d’équipe, autonomie, sociabilité et sens des responsabilités.</li>
+                                        <li>Intérêt pour la cybersécurité : pratique hebdomadaire sur TryHackMe.</li>
+                                    </ul>
+                                    <button class="cv-flip-return" type="button">Retourner la carte</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
                 </article>
             </section>
         </div>
