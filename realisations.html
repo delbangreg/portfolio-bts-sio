@@ -46,50 +46,14 @@
             <section class="content-section" id="ecole">
                 <h2 class="section-title">Réalisations à l’<span>école</span></h2>
                 <div class="realisation-grid">
-                    <!-- AJOUTER UNE CARTE : copie-colle un bloc <details class="realisation-card" data-tilt> ci-dessous, puis remplace l’emoji, le titre, le résumé et les détails. -->
-                    <details class="realisation-card" data-tilt>
-                        <summary class="realisation-card-summary">
-                            <span class="realisation-emoji" aria-hidden="true">🌐</span>
-                            <span class="realisation-heading">
-                                <span class="realisation-label">EXEMPLE FICTIF · À REMPLACER</span>
-                                <strong class="realisation-title">Maquette réseau avec VLAN</strong>
-                                <span class="realisation-teaser">Segmenter un petit réseau de laboratoire et vérifier la communication entre les postes.</span>
-                            </span>
-                            <span class="realisation-toggle" aria-hidden="true">+</span>
-                        </summary>
-                        <div class="realisation-details">
-                            <section>
-                                <h3>Résumé de la réalisation</h3>
-                                <p>
-                                    Dans cet exemple pédagogique fictif, une maquette réseau est
-                                    organisée en plusieurs VLAN afin de séparer les équipements.
-                                    Des tests de connectivité servent à vérifier le fonctionnement
-                                    et à repérer les erreurs de configuration.
-                                </p>
-                            </section>
-                            <section>
-                                <h3>Objectif et démarche</h3>
-                                <ul>
-                                    <li>Définir un plan d’adressage simple et les besoins de segmentation.</li>
-                                    <li>Configurer les équipements de la maquette et tester les communications.</li>
-                                    <li>Consigner les résultats et les corrections apportées.</li>
-                                </ul>
-                            </section>
-                            <section class="realisation-documentation">
-                                <h3>Documentation supplémentaire</h3>
-                                <p>À ajouter : schéma réseau, tableau d’adressage, consignes du TP et captures anonymisées.</p>
-                            </section>
-                        </div>
-                    </details>
-
-                    <!-- Pour une autre carte d’école, duplique le bloc details ci-dessus et adapte tout son texte. -->
+                    <!-- AJOUTER UNE CARTE : copie-colle un bloc details.realisation-card et adapte son contenu. -->
                     <details class="realisation-card" data-tilt>
                         <summary class="realisation-card-summary">
                             <span class="realisation-emoji" aria-hidden="true">🖥️</span>
                             <span class="realisation-heading">
-                                <span class="realisation-label">EXEMPLE FICTIF · À REMPLACER</span>
-                                <strong class="realisation-title">Installation d’un serveur Linux</strong>
-                                <span class="realisation-teaser">Préparer une machine virtuelle et documenter les réglages de base d’un serveur.</span>
+                                <span class="realisation-label">TP · ADMINISTRATION SYSTÈME</span>
+                                <strong class="realisation-title">Déploiement et administration d’un domaine Windows</strong>
+                                <span class="realisation-teaser">Mise en place d’une infrastructure Active Directory avec Windows Server, DNS et les stratégies de groupe (GPO).</span>
                             </span>
                             <span class="realisation-toggle" aria-hidden="true">+</span>
                         </summary>
@@ -97,22 +61,140 @@
                             <section>
                                 <h3>Résumé de la réalisation</h3>
                                 <p>
-                                    Cet exemple fictif présente l’installation d’un système Linux
-                                    dans une machine virtuelle, puis le paramétrage de base du
-                                    réseau et des comptes pour un environnement de test.
+                                    Ce TP consiste à déployer et administrer un domaine Windows à partir de machines virtuelles.
+                                    Il comprend la configuration d’un contrôleur de domaine, la création des utilisateurs et des
+                                    groupes, l’intégration d’un poste client ainsi que le déploiement de stratégies de groupe,
+                                    de scripts de connexion et d’un lecteur réseau.
                                 </p>
                             </section>
                             <section>
                                 <h3>Objectif et démarche</h3>
                                 <ul>
-                                    <li>Créer la machine virtuelle et installer le système choisi.</li>
-                                    <li>Appliquer les réglages initiaux prévus dans le scénario de TP.</li>
-                                    <li>Vérifier l’accès réseau et consigner les commandes utiles.</li>
+                                    <li>Configurer le réseau du serveur et installer les rôles Active Directory et DNS.</li>
+                                    <li>Créer et organiser les utilisateurs, les groupes et les unités d’organisation (OU).</li>
+                                    <li>Intégrer une station de travail au domaine Windows.</li>
+                                    <li>Déployer des GPO, des scripts PowerShell et un lecteur réseau.</li>
+                                    <li>Vérifier le fonctionnement des services et diagnostiquer les problèmes de DNS et d’application des GPO.</li>
                                 </ul>
                             </section>
                             <section class="realisation-documentation">
-                                <h3>Documentation supplémentaire</h3>
-                                <p>À ajouter : fiche de configuration, commandes utilisées et procédure de vérification.</p>
+                                <h3>Documents supplémentaires</h3>
+                                <p>Pas pour l’instant.</p>
+                            </section>
+                        </div>
+                    </details>
+                    <details class="realisation-card" data-tilt>
+                        <summary class="realisation-card-summary">
+                            <span class="realisation-emoji" aria-hidden="true">🐍</span>
+                            <span class="realisation-heading">
+                                <span class="realisation-label">TP · PROGRAMMATION PYTHON</span>
+                                <strong class="realisation-title">Développement d’un outil d’inventaire du système de fichiers en Python</strong>
+                                <span class="realisation-teaser">Initiation à la programmation Python et création d’un script d’analyse et de comptage des fichiers et répertoires.</span>
+                            </span>
+                            <span class="realisation-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="realisation-details">
+                            <section>
+                                <h3>Résumé de la réalisation</h3>
+                                <p>
+                                    Ce TP consiste à développer un programme Python permettant d’analyser un répertoire et son
+                                    arborescence afin d’en réaliser un inventaire. Le programme permet de compter les fichiers
+                                    et les dossiers, d’identifier les extensions et de générer un rapport récapitulatif. Il
+                                    permet également de mettre en pratique les bases de la programmation Python.
+                                </p>
+                            </section>
+                            <section>
+                                <h3>Objectif et démarche</h3>
+                                <ul>
+                                    <li>Découvrir les bases de Python : variables, types de données, conditions et boucles.</li>
+                                    <li>Créer et organiser un projet Python avec l’outil uv.</li>
+                                    <li>Utiliser des fonctions et des collections pour structurer le programme.</li>
+                                    <li>Parcourir récursivement les fichiers et répertoires avec pathlib.</li>
+                                    <li>Développer un outil d’inventaire capable de compter et classer les fichiers par extension.</li>
+                                    <li>Générer un rapport synthétique et ajouter des fonctionnalités de filtrage et d’analyse.</li>
+                                </ul>
+                            </section>
+                            <section class="realisation-documentation">
+                                <h3>Documents supplémentaires</h3>
+                                <p>Pas pour l’instant.</p>
+                            </section>
+                        </div>
+                    </details>
+
+                    <details class="realisation-card" data-tilt>
+                        <summary class="realisation-card-summary">
+                            <span class="realisation-emoji" aria-hidden="true">🐧</span>
+                            <span class="realisation-heading">
+                                <span class="realisation-label">TP · ADMINISTRATION LINUX</span>
+                                <strong class="realisation-title">Intégration d’une machine Debian à un domaine Windows Active Directory</strong>
+                                <span class="realisation-teaser">Installation et configuration d’un poste Linux Debian pour permettre l’authentification et l’ouverture de session avec des comptes utilisateurs Active Directory.</span>
+                            </span>
+                            <span class="realisation-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="realisation-details">
+                            <section>
+                                <h3>Résumé de la réalisation</h3>
+                                <p>
+                                    Mettre en place une machine virtuelle Debian et l’intégrer à une infrastructure Windows Server
+                                    disposant d’un domaine Active Directory. Le travail consiste à configurer le réseau et le DNS,
+                                    installer les outils nécessaires à l’intégration, puis mettre en place l’authentification des
+                                    utilisateurs du domaine grâce à Kerberos, SSSD et PAM. L’objectif final est de pouvoir ouvrir
+                                    une session graphique Debian avec un compte Active Directory.
+                                </p>
+                            </section>
+                            <section>
+                                <h3>Objectif et démarche</h3>
+                                <ul>
+                                    <li>Installer et configurer une machine virtuelle Debian avec un environnement graphique.</li>
+                                    <li>Configurer le nom d’hôte, l’adressage IP, le DNS et la synchronisation de l’heure.</li>
+                                    <li>Installer les outils nécessaires à l’intégration Active Directory : realmd, SSSD, Kerberos et adcli.</li>
+                                    <li>Découvrir le domaine Windows et intégrer la machine Debian à Active Directory.</li>
+                                    <li>Configurer et vérifier l’identification et l’authentification des utilisateurs du domaine.</li>
+                                    <li>Activer la création automatique des répertoires personnels et tester l’ouverture d’une session graphique avec un compte Active Directory.</li>
+                                </ul>
+                            </section>
+                            <section class="realisation-documentation">
+                                <h3>Documents supplémentaires</h3>
+                                <p>Pas pour l’instant.</p>
+                            </section>
+                        </div>
+                    </details>
+
+                    <details class="realisation-card" data-tilt>
+                        <summary class="realisation-card-summary">
+                            <span class="realisation-emoji" aria-hidden="true">🐋</span>
+                            <span class="realisation-heading">
+                                <span class="realisation-label">TP · DOCKER ET DÉVELOPPEMENT WEB</span>
+                                <strong class="realisation-title">Déploiement d’une application web Django avec Docker et authentification Active Directory</strong>
+                                <span class="realisation-teaser">Initiation à la conteneurisation avec Docker et Docker Compose, création d’une application web Python et intégration de l’authentification LDAP auprès d’un domaine Active Directory.</span>
+                            </span>
+                            <span class="realisation-toggle" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="realisation-details">
+                            <section>
+                                <h3>Résumé de la réalisation</h3>
+                                <p>
+                                    Développer et déployer une application web Django sur un serveur Debian à l’aide de Docker.
+                                    L’application permet aux utilisateurs de s’authentifier avec leurs identifiants Active Directory
+                                    via LDAP. Après connexion, une page d’accueil personnalisée affiche un LOLCAT en ASCII ainsi que
+                                    les informations du compte utilisateur. Le projet permet également de découvrir la gestion des
+                                    conteneurs, des images, des volumes et des variables d’environnement.
+                                </p>
+                            </section>
+                            <section>
+                                <h3>Objectif et démarche</h3>
+                                <ul>
+                                    <li>Installer et configurer Docker Engine et Docker Compose sur Debian.</li>
+                                    <li>Découvrir les concepts fondamentaux de Docker : images, conteneurs, volumes et réseaux.</li>
+                                    <li>Créer une application web avec Python et Django, puis construire une image à l’aide d’un Dockerfile.</li>
+                                    <li>Configurer l’authentification des utilisateurs auprès d’Active Directory via LDAP et StartTLS.</li>
+                                    <li>Déployer l’application avec Docker Compose et gérer les variables d’environnement pour protéger les informations sensibles.</li>
+                                    <li>Tester l’application, diagnostiquer les erreurs et appliquer des bonnes pratiques de sécurité.</li>
+                                </ul>
+                            </section>
+                            <section class="realisation-documentation">
+                                <h3>Documents supplémentaires</h3>
+                                <p>Pas pour l’instant.</p>
                             </section>
                         </div>
                     </details>

@@ -33,6 +33,39 @@ if (supportsPointerTilt && !prefersReducedMotion) {
     });
 }
 
+const realisationGrids = document.querySelectorAll(".realisation-grid");
+
+function equalizeRealisationRows() {
+    realisationGrids.forEach((grid) => {
+        const cards = [...grid.querySelectorAll(".realisation-card")];
+        cards.forEach((card) => {
+            card.style.minHeight = "";
+        });
+
+        const rows = new Map();
+        cards.forEach((card) => {
+            const rowTop = card.offsetTop;
+            const row = rows.get(rowTop) || [];
+            row.push(card);
+            rows.set(rowTop, row);
+        });
+
+        rows.forEach((row) => {
+            const rowHeight = Math.max(
+                ...row.map((card) =>
+                    card.querySelector(".realisation-card-summary").offsetHeight
+                )
+            );
+            row.forEach((card) => {
+                card.style.minHeight = `${rowHeight}px`;
+            });
+        });
+    });
+}
+
+equalizeRealisationRows();
+window.addEventListener("resize", equalizeRealisationRows);
+
 const newsList = document.getElementById("news-list");
 
 if (newsList) {
